@@ -304,33 +304,33 @@ button:hover{
 
 
 
-.footer-section{
+.footer-section {
     background: #0f172a;
     color: white;
     padding: 60px 8% 20px;
     position: relative;
 }
 
-.footer-container{
+.footer-container {
     display: flex;
     flex: 1;
     justify-content: space-between;
     gap: 40px;
 }
 
-.footer-box{
+.footer-box {
     flex: 1;
     min-width: 220px;
 }
 
-.footer-logo{
+.footer-logo {
     font-size: 1.8rem;
     letter-spacing: 1px;
     font-weight: 700;
     animation: fadeIn2 1.2s ease;
 }
 
-.footer-about{
+.footer-about {
     margin-top: 10px;
     line-height: 1.6;
     opacity: 0.85;
@@ -343,17 +343,17 @@ button:hover{
 
 
 
-.footer-box h3{
+.footer-box h3 {
     margin-bottom: 15px;
     font-size: 1.3rem;
     color: #fbbf24;
 }
 
-.footer-box ul{
+.footer-box ul {
     list-style: none;
 }
 
-.footer-box ul li a{
+.footer-box ul li a {
     text-decoration: none;
     color: #cbd5e1;
     margin-bottom: 10px;
@@ -361,28 +361,28 @@ button:hover{
     transition: 0.3s ease;
 }
 
-.footer-box ul li a:hover{
+.footer-box ul li a:hover {
     color: #fbbf24;
     transform: translateX(5px);
 }
 
-.footer-box p{
+.footer-box p {
     color: #cbd5e1;
     margin: 8px 0;
 
 }
 
-.footer-box p i{
+.footer-box p i {
     color: #fbbf24;
     margin-right: 7px;
 }
 
-.news-letter{
+.news-letter {
     display: flex;
     margin-top: 10px;
 }
 
-.news-letter input{
+.news-letter input {
     width: 70%;
     padding: 10px;
     border: none;
@@ -391,7 +391,7 @@ button:hover{
 
 }
 
-.news-letter button{
+.news-letter button {
     width: 30%;
     background: #fbbf24;
     border: none;
@@ -400,13 +400,13 @@ button:hover{
     transition: 0.3s ease;
 }
 
-.news-letter button:hover{
+.news-letter button:hover {
     background: white;
     color: #0f172a;
     transform: scale(1.05);
 }
 
-.footer-bottom{
+.footer-bottom {
     text-align: center;
     margin-top: 40px;
     padding-top: 20px;
@@ -416,12 +416,13 @@ button:hover{
 
 }
 
-@keyframes fadeIn2{
-    from{
+@keyframes fadeIn2 {
+    from {
         opacity: 0;
         transform: translateY(-20px);
     }
-    to{
+
+    to {
         opacity: 1;
         transform: translateY(0);
     }
